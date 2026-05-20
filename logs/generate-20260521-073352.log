@@ -1,0 +1,4 @@
+[2026-05-21 07:33:52] === Article Generation Started ===
+[2026-05-21 07:33:53] Selected topic: Gemini API File Search is now multimodal: build efficient, verifiable RAG
+[2026-05-21 07:33:53] Calling Ollama API for topic: Gemini API File Search is now multimodal: build efficient, verifiable RAG
+[2026-05-21 07:36:02] ERROR: Article generation failed. Exiting.
