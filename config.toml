@@ -1,0 +1,22 @@
+baseURL = "https://go-suzuki.github.io/"
+languageCode = "ja"
+defaultContentLanguage = "ja"
+title = "Tech Auto Blog"
+theme = "PaperMod"
+
+[params]
+  description = "AI-generated technical blog"
+  defaultTheme = "light"
+
+[params.homeInfoParams]
+  Title = "Tech Auto Blog"
+  Content = "Automated technical articles about AI, OSS tools, and development."
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  page = ["HTML"]
+  section = ["HTML"]
