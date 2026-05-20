@@ -1,0 +1,125 @@
+{
+  "collected_at": "2026-05-21T05:29:47.977074",
+  "topics": [
+    {
+      "title": "I/O 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Tue, 19 May 2026 17:45:00 +0000"
+    },
+    {
+      "title": "Introducing Managed Agents in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Tue, 19 May 2026 17:45:00 +0000"
+    },
+    {
+      "title": "Bring any idea to life: Google AI Studio at I/O 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-studio-io-2026/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Tue, 19 May 2026 17:45:00 +0000"
+    },
+    {
+      "title": "Building the agentic future: Developer highlights from I/O 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Tue, 19 May 2026 17:45:00 +0000"
+    },
+    {
+      "title": "Gemini API File Search is now multimodal: build efficient, verifiable RAG",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/expanded-gemini-api-file-search-multimodal-rag/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Tue, 05 May 2026 18:00:00 +0000"
+    },
+    {
+      "title": "Accelerating Gemma 4: faster inference with  multi-token prediction drafters",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/multi-token-prediction-gemma-4/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Tue, 05 May 2026 16:00:00 +0000"
+    },
+    {
+      "title": "The latest AI news we announced in April 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-april-2026/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Mon, 04 May 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Reduce friction and latency for long-running jobs with Webhooks in Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/event-driven-webhooks/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Mon, 04 May 2026 15:30:00 +0000"
+    },
+    {
+      "title": "Join the new AI Agents Vibe Coding Course from Google and Kaggle",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-genai-intensive-course-vibe-coding-june-2026/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Mon, 27 Apr 2026 13:00:00 +0000"
+    },
+    {
+      "title": "Deep Research Max: a step change for autonomous research agents",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Tue, 21 Apr 2026 15:30:00 +0000"
+    },
+    {
+      "title": "Start vibe coding in AI Studio with your Google AI subscription.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-one-ai-studio/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Mon, 20 Apr 2026 16:32:00 +0000"
+    },
+    {
+      "title": "Prepay for the Gemini API to get more control over your spend",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/prepay-gemini-api/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Wed, 15 Apr 2026 14:00:00 +0000"
+    },
+    {
+      "title": "Introducing Learn Mode: your personal coding tutor in Google Colab",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/colab-updates/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Wed, 08 Apr 2026 16:00:00 +0000"
+    },
+    {
+      "title": "Gemma 4: Byte for byte, the most capable open models",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Thu, 02 Apr 2026 16:00:00 +0000"
+    },
+    {
+      "title": "New ways to balance cost and reliability in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-flex-and-priority-inference/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Thu, 02 Apr 2026 16:00:00 +0000"
+    },
+    {
+      "title": "The latest AI news we announced in March 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-march-2026/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Wed, 01 Apr 2026 13:00:00 +0000"
+    },
+    {
+      "title": "Improve coding agents’ performance with Gemini API Docs MCP and Agent Skills.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-docsmcp-agent-skills/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Wed, 01 Apr 2026 12:54:00 +0000"
+    },
+    {
+      "title": "Build with Veo 3.1 Lite, our most cost-effective video generation model",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/veo-3-1-lite/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Tue, 31 Mar 2026 16:00:00 +0000"
+    },
+    {
+      "title": "Build real-time conversational agents with Gemini 3.1 Flash Live",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-3-1-flash-live/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Thu, 26 Mar 2026 15:00:00 +0000"
+    },
+    {
+      "title": "Build with Lyria 3, our newest music generation model",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/lyria-3-developers/",
+      "source": "https://blog.google/technology/developers/rss/",
+      "pubDate": "Wed, 25 Mar 2026 16:00:00 +0000"
+    }
+  ]
+}
